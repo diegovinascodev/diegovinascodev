@@ -7,7 +7,10 @@ I build payroll and finance software, where a rounding error lands in someone's 
 
 That code is private, so what you will find here are my own projects. On [my website](https://diegovinascodev.github.io) you can move a salary and see how the payroll rules apply.
 
-### Featured project
+### Featured projects
+
+**[Monthly payroll](https://github.com/diegovinascodev/monthly-payroll)**: a web application that works out a month of Colombian payroll. In July 2026 the law changed twice, so each hour is paid with the rules of the day it was worked, and a closed month never changes.
+`Java 21` `Spring Boot` `Hibernate` `SQL Server` `Liquibase` `Angular`
 
 **[Shopify full-stack integration](https://github.com/diegovinascodev/shopify-fullstack-portfolio)**: a custom Liquid storefront plus an embedded admin app. It handles webhooks without processing the same one twice, stores as little customer data as possible, and reports on orders.
 `Liquid` `JavaScript` `React Router` `GraphQL` `Prisma` `PostgreSQL`
@@ -32,7 +35,7 @@ That code is private, so what you will find here are my own projects. On [my web
 
 Desarrollo software de nómina y finanzas, donde un error de redondeo termina en la cuenta bancaria de alguien. Desde enero de 2024 trabajo en el ERP financiero de la Universidad Surcolombiana, sobre todo en nómina y prenómina: del modelo de datos a la API y a la pantalla que usa la gente.
 
-Ese código es privado, así que aquí encuentras mis proyectos propios. El principal es una [integración completa con Shopify](https://github.com/diegovinascodev/shopify-fullstack-portfolio): una tienda a la medida en Liquid y una aplicación de administración con webhooks, PostgreSQL y reportes de pedidos.
+Ese código es privado, así que aquí encuentras mis proyectos propios. Los principales son una [aplicación de nómina mensual](https://github.com/diegovinascodev/monthly-payroll) en Java, Spring Boot y Angular, que paga cada hora con las reglas del día en que se trabajó, y una [integración completa con Shopify](https://github.com/diegovinascodev/shopify-fullstack-portfolio): una tienda a la medida en Liquid y una aplicación de administración con webhooks, PostgreSQL y reportes de pedidos.
 
 En [mi página](https://diegovinascodev.github.io/?lang=es) puedes mover un salario y ver cómo se aplican las reglas de nómina.
 
