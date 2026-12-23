@@ -1,0 +1,37 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Diego Vinasco, software engineer. Java, Spring Boot, Angular and SQL Server." src="assets/header-light.svg" width="100%">
+</picture>
+
+I build payroll and finance software, where a rounding error lands in someone's bank account. Since January 2024 I have worked on the financial ERP of Universidad Surcolombiana in Colombia, mostly on payroll and pre-payroll: from the database model to the API to the screen people use.
+
+That code is private, so what you will find here are my own projects.
+
+### Featured project
+
+**[Shopify full-stack integration](https://github.com/diegovinascodev/shopify-fullstack-portfolio)**: a custom Liquid storefront plus an embedded admin app. It handles webhooks without processing the same one twice, stores as little customer data as possible, and reports on orders.
+`Liquid` `JavaScript` `React Router` `GraphQL` `Prisma` `PostgreSQL`
+
+### What I work with
+
+| | |
+|---|---|
+| **Backend** | Java 21, Spring Boot 3, JPA/Hibernate, REST APIs, JWT |
+| **Data** | SQL Server, PostgreSQL, Liquibase, data modelling, query tuning |
+| **Frontend** | Angular, TypeScript, RxJS, PrimeNG |
+| **Quality and delivery** | JUnit, Mockito, SonarQube, Docker, GitFlow |
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/diego-vinasco-757578233/) · Neiva, Colombia (UTC-5) · Spanish and English
+
+<details>
+<summary><b>Leer en español</b></summary>
+
+<br>
+
+Desarrollo software de nómina y finanzas, donde un error de redondeo termina en la cuenta bancaria de alguien. Desde enero de 2024 trabajo en el ERP financiero de la Universidad Surcolombiana, sobre todo en nómina y prenómina: del modelo de datos a la API y a la pantalla que usa la gente.
+
+Ese código es privado, así que aquí encuentras mis proyectos propios. El principal es una [integración completa con Shopify](https://github.com/diegovinascodev/shopify-fullstack-portfolio): una tienda a la medida en Liquid y una aplicación de administración con webhooks, PostgreSQL y reportes de pedidos.
+
+</details>

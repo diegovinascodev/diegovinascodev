@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Diego Vinasco, software engineer. Java, Spring Boot, Angular and SQL Server.">
+<style>
+.s{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font:20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9dbbae;white-space:pre}
+.v{fill:#e9f2ec} .n{fill:#f2b84b;font-weight:700}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes dr{from{stroke-dashoffset:340}to{stroke-dashoffset:0}}
+.r{animation:in .45s ease-out both} .d{stroke-dasharray:340;animation:dr .6s ease-out 1.9s both}
+@media (prefers-reduced-motion:reduce){.r,.d{animation:none}}
+</style>
+<rect width="1200" height="300" rx="14" fill="#0f1f1a"/>
+<text x="64" y="134" class="s" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#e9f2ec">Diego Vinasco</text>
+<text x="66" y="180" class="s" font-size="27" fill="#e9f2ec">Software engineer</text>
+<text x="66" y="218" class="s" font-size="22" fill="#9dbbae">Java, Spring Boot, Angular, SQL Server</text>
+<g class="r" style="animation-delay:0.50s"><text x="790" y="112" class="m">Gross pay</text><text x="1130" y="112" class="m v" text-anchor="end">4,200,000</text></g><line x1="790" x2="1130" y1="125" y2="125" stroke="#27473c"/><g class="r" style="animation-delay:0.95s"><text x="790" y="150" class="m">Health  4%</text><text x="1130" y="150" class="m v" text-anchor="end">-168,000</text></g><line x1="790" x2="1130" y1="163" y2="163" stroke="#27473c"/><g class="r" style="animation-delay:1.40s"><text x="790" y="188" class="m">Pension 4%</text><text x="1130" y="188" class="m v" text-anchor="end">-168,000</text></g><line x1="790" x2="1130" y1="201" y2="201" stroke="#27473c"/>
+<line x1="790" x2="1130" y1="209" y2="209" stroke="#f2b84b" stroke-width="2.5" class="d"/>
+<g class="r" style="animation-delay:2.4s"><text x="790" y="244" class="m n">Net pay</text><text x="1130" y="244" class="m n" text-anchor="end">3,864,000</text></g>
+</svg>
